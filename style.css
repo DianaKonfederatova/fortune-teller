@@ -1,0 +1,156 @@
+body {
+    background-image: url('Mystical background.jpg'); 
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    color: #e8e6f0; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    
+    min-height: 100vh;
+    margin: 0;
+}
+
+blockquote {
+    text-align: center;
+}
+
+.card {
+    max-width: 600px;
+    padding: 20px;
+    margin: 20px auto;
+    border: 2px solid #d7e4ec;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    color: #430979;  
+    object-fit: contain; 
+}
+
+#main-title {
+    color: #d4a5ff;
+    text-shadow: 0 0 10px rgba(212, 165, 255, 0.5);
+    text-align: center;
+}
+
+main {
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(212, 165, 255, 0.3);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.title {
+    width: 220px;                
+    white-space: nowrap;          
+    overflow: hidden;             
+    text-overflow: ellipsis;   
+}
+
+a:hover {
+    color: orange;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; 
+}
+
+.scroll-text {
+    height: 60px;          
+    overflow-y: auto;      
+    padding: 8px;
+    border: 1px dashed #a0a0a0;  
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #430979;
+}
+
+header img {
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    object-fit: cover;
+}
+
+footer {
+    color: #f7f9f6; 
+    text-align: center;
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+
+
+footer a {
+    color: inherit; 
+    text-decoration: underline;
+}
+
+footer ul {
+    list-style: none;   
+    padding: 0;         
+    margin: 0;
+}
+
+a:hover {
+    color: orange;
+}
+
+nav {
+    text-align: center; 
+    margin: 20px 0;
+}
+
+nav a {
+    color: #d4a5ff;            
+    text-decoration: none;      
+    font-weight: bold;          
+    transition: color 0.3s ease; 
+}
+
+button {
+    opacity: 0.8;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+p {
+    color: #faf7fb; 
+}
+
+
+/*это правило победило : Вес селектора "p" = 1 (только тег).
+   Вес селектора ".card p" = 11 (класс 10 + тег 1).
+   11 > 1, поэтому побеждает .card p. Мы использовали класс (.card) в селекторе, что увеличило его вес (специфичность) с 1 до 11. Браузер автоматически выбрал более "сильное" правило .card p, а правило p стало зачёркнутым в DevTools.*/
+.card p { 
+    color: #430979; 
+}
+
+caption {
+    color: #d4a5ff;
+    text-shadow: 0 0 10px rgba(212, 165, 255, 0.5);
+    text-align: center;
+}
+
+th {
+    color: #430979; 
+    padding: 12px;
+    font-weight: bold;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+tfoot td {
+    color: #430979; 
+    background-color: #f2f2f2;
+    padding: 12px;
+    border: 1px solid #ddd;
+}
