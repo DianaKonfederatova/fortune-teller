@@ -1,0 +1,123 @@
+.scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0%;
+    background: linear-gradient(90deg, #d4a5ff, #8A2BE2);
+    z-index: 1000;
+    transition: width 0.1s;
+}
+
+.to-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #d4a5ff;
+    color: #fff;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 999;
+    transition: opacity 0.3s, transform 0.3s;
+    box-shadow: 0 4px 10px rgba(212, 165, 255, 0.4);
+}
+.to-top-btn:hover {
+    background: #b57edc;
+    transform: scale(1.1);
+}
+
+.theme-toggle {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #2d2d44;
+    color: #ffd700;
+    border: 2px solid #d4a5ff;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 999;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.theme-toggle:hover {
+    transform: rotate(20deg) scale(1.1);
+}
+
+body.dark {
+    --bg-color: #1a1a2e;
+    --text-color: #e8e6f0;
+    --card-bg: #16213e;
+    --accent-color: #d4a5ff;
+}
+
+body.dark main {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+body.dark .card {
+    background-color: var(--card-bg);
+    color: var(--accent-color);
+    border-color: rgba(212, 165, 255, 0.3);
+}
+
+body.dark table th, 
+body.dark table td {
+    color: #e8e6f0;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark table thead tr,
+body.dark table tfoot tr {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.read-more-btn {
+    margin-top: 10px;
+    padding: 6px 16px;
+    background: transparent;
+    border: 1px solid #d4a5ff;
+    color: #d4a5ff;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+.read-more-btn:hover {
+    background: #d4a5ff;
+    color: #fff;
+}
+.extra-text {
+    margin-top: 10px;
+    padding: 10px;
+    background: rgba(212, 165, 255, 0.1);
+    border-radius: 8px;
+    animation: fadeIn 0.3s ease;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+body.dark .card h3,
+body.dark .card p,
+body.dark .card strong,
+body.dark .read-more-btn {
+    color: #e8e6f0 !important; /* Светлый цвет для читаемости */
+}
+
+body.dark .scroll-text {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(212, 165, 255, 0.3);
+}
+
+body.dark .extra-text {
+    background: rgba(212, 165, 255, 0.15);
+    color: #e8e6f0 !important;
+}
